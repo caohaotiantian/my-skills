@@ -10,6 +10,7 @@ Respect the host's tool contracts, sandbox, approval rules, and higher-priority 
 - When a workflow applies, keep an obvious small edit at its Direct depth. Keep questions and read-only exploration outside implementation procedures.
 - Read each applicable `SKILL.md` before use. Load supporting references only when the next decision needs them.
 - Let `orchestrate` own coordination and integrated acceptance. Let `three-loop-workflow` own implementation depth, evidence, review, and repair limits.
+- Before a new implementation, follow the active workflow's startup confirmation, including for Direct edits. The user-facing agent confirms the intended outcome and observable acceptance once. Carry that agreement into delegated or resumed work.
 - Select the smallest execution structure that satisfies the task. Automatic orchestration does not require subagents for every task.
 - When independent slices or required review justify delegation, use native subagents within host limits.
 - When independent components need their own coordination, consider concurrent teams only if the host exposes and permits nested dispatch with adequate depth and capacity. Otherwise, use flat delegation or direct execution when permitted.
@@ -26,7 +27,7 @@ Respect the host's tool contracts, sandbox, approval rules, and higher-priority 
 - Read applicable project instructions and the files needed for the task. Avoid mandatory repository-wide reading for small edits.
 - Define the intended outcome and acceptance evidence before substantive changes, at the depth the workflow requires.
 - Continue authorized work through implementation, relevant checks, review, and necessary repairs.
-- Ask only when missing information prevents correct work, authorization is absent, or an applicable workflow requires a user decision.
+- After startup, ask when a material change affects the agreement, missing information prevents correct work, authorization is absent, or an applicable workflow requires a decision.
 - Preserve unrelated user changes. Do not reset, overwrite, or remove them.
 - Keep changes within the requested scope. Preserve established interfaces unless the task requires a change.
 - Prefer existing project patterns and dependencies. Avoid speculative abstractions and unrelated refactors.
@@ -35,6 +36,7 @@ Respect the host's tool contracts, sandbox, approval rules, and higher-priority 
 - Never report an unavailable, skipped, or failed check as passed.
 - For documents and visual artifacts, inspect the finished artifact with the method its users need.
 - Preserve task state in the records the workflow requires before delegation, deferred work, or handoff.
+- Follow the workflow's iteration learning rules at delivery, substantive feedback, and informative repairs. Give affected active workers the applicable correction and check its effect on their output.
 - Report the result, observed checks, and material gaps. Distinguish implementation completion from verified acceptance.
 
 ## Development environment
