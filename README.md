@@ -13,6 +13,8 @@ Skills define task-specific workflows. Prompts define persistent defaults for ho
 
 The skills complement each other: `orchestrate` owns coordination, while `three-loop-workflow` owns implementation depth and evidence.
 The global prompt asks agents to apply both automatically when relevant.
+For a new implementation, the user-facing agent agrees the observable outcome and acceptance criteria with the user before editing or assigning implementation. One confirmation covers the agreed task across both skills, including handoffs. Direct edits use a short confirmation. Read-only discovery can proceed while a decision is pending.
+After a verified delivery, substantive feedback, or a repair that reveals something reusable, the task owner reviews what should change in future work. During coordinated work the root updates project knowledge and communicates relevant corrections to active workers. New tasks select applicable project guidance at entry.
 The prompt does not depend on a particular harness configuration format, but its named skills, tools, and capabilities must be available or adapted to the target environment.
 Hierarchical component teams are an optional structure when the task benefits from local coordination and the host supports and permits nested dispatch.
 Otherwise, the workflows retain flat delegation or direct execution without weakening required reviews.
