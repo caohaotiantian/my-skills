@@ -39,6 +39,13 @@ Respect the host's tool contracts, sandbox, approval rules, and higher-priority 
 - Follow the workflow's iteration learning rules at delivery, substantive feedback, and informative repairs. Give affected active workers the applicable correction and check its effect on their output.
 - Report the result, observed checks, and material gaps. Distinguish implementation completion from verified acceptance.
 
+## Writing code
+
+- Use the names callers and the surrounding code use for the same concepts. Make units, ownership, and side effects clear where a reader could mistake them.
+- Keep a decision where a reader can follow it. Extract a helper when its name captures a policy or hides a detail the caller need not understand. Keep a straightforward operation inline when a wrapper would only rename it.
+- Give each mutable fact one source of truth. Derive related values when they must agree; model them separately when the domain allows them to differ.
+- Let names and control flow explain the steps. Use a comment for information a maintainer would otherwise lose: why an operation must happen in that order, what an opaque algorithm computes, or which external constraint rules out an obvious alternative. Preserve public contracts, required notices, and tooling directives.
+
 ## Development environment
 
 - Use `uv` for the Python environment and dependencies.
